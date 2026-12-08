@@ -1,0 +1,20 @@
+{
+  "name": "loopprojectfile",
+  "package": "LoopProjectFile",
+  "version": "1.0.0",
+  "title": "مكتبة loopprojectfile — مكتبة LoopProjectFile للغة APL للغة APL",
+  "description": "مكتبة LoopProjectFile للغة APL. كلمات عربية للغة APL تلف حزمة LoopProjectFile.",
+  "entry": "loopprojectfile_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "LoopProjectFile"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "loopprojectfile"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-loopprojectfile"
+}
